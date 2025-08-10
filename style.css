@@ -1,0 +1,29 @@
+label{
+    margin:200px;
+    font-weight: bold;
+    font-size: xx-large;
+    color:red;
+}
+.inputdiv{
+    margin-left:200px;
+    font-weight: bold;
+    font-size: xx-large;
+}
+.buttondiv button{
+    margin-left:250px;
+    font-weight: bold;
+    font-size: medium;
+    background-color: green;
+}
+.result label{
+    margin-left:250px;
+    font-weight: bold;
+    font-size: xx-large;
+    color:green;
+}
+.background button{
+    margin-left: 250px;
+    font-weight: bold;
+    font-size: medium;
+    background-color: blueviolet;
+}
